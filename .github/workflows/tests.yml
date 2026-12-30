@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install --upgrade pip pytest
+      - name: Run the engine test suite
+        run: python -m pytest -q
+
+  # The research harness is the system's costliest mechanism (~50-100 agents per
+  # run) and its only regression test was a hand-run node script that no gate
+  # ever executed — not CI, not pytest, not LOOP.md (audit 2026-07-29, F-A9).
+  research-harness-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Syntax-check the harness
+        run: node --check .claude/workflows/deep-research.js
+      - name: Run the harness smoke test (stubbed agents, no network)
+        run: node .claude/workflows/deep-research.smoke.mjs

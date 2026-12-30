@@ -1,0 +1,3 @@
+# Append-only JSONL: concurrent appends from different machines union-merge
+# instead of conflicting (both sides' new lines are kept).
+usage/events.jsonl merge=union

@@ -1,0 +1,17 @@
+{
+  "name": "options-advisor",
+  "version": "0.6.0",
+  "description": "Personal, self-learning options advisor for covered-call / LEAP / PMCC strategies. Ingests broker data, advises per a research-backed framework, and learns your risk parameters over time. Advice only \u2014 never places trades.",
+  "author": {
+    "name": "Your Name"
+  },
+  "keywords": [
+    "options",
+    "covered-calls",
+    "leaps",
+    "pmcc",
+    "trading",
+    "finance"
+  ],
+  "hooks": "./hooks/hooks.json"
+}

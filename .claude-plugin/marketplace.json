@@ -1,0 +1,18 @@
+{
+  "name": "options-advisor-local",
+  "owner": {
+    "name": "Your Name"
+  },
+  "metadata": {
+    "description": "Local marketplace for this clone. Plugin versions here mirror .claude-plugin/plugin.json \u2014 that file is the single writer.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "options-advisor",
+      "source": "./",
+      "description": "Personal options advisor (ingest / advise / learn) for covered-call & LEAP strategies. Advice only.",
+      "version": "0.6.0"
+    }
+  ]
+}

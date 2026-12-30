@@ -1,0 +1,1845 @@
+# VST — fundamentals pass for the own-worthy / wheelable / LEAP-eligible decision (2026-09-24)
+
+**Run:** lite tier, wf_26bdd8c1-cb7, 55 agents, 0 errors, 3-vote adversarial (stats: {"tier": "lite", "angles": 3, "sourcesFetched": 12, "claimsExtracted": 56, "claimsVerified": 12, "confirmed": 8, "killed": 4, "unadjudicated": 0, "urlDupes": 2, "budgetDropped": 4, "agentCalls": 55, "afterSynthesis": 9}). Decision served: does Vistra pass the fundamentals-first gate (growth / quality / value on the PEG ladder 1.38 marginal / 1.6 fail / risk) to join the own-worthy list — assignable via cash-secured put and eligible for a deep-ITM 18–36 mo LEAP — after it screened 4% above its 52-week low (132.66, 2026-05-19) with IV30 percentile rank 0. Same-session deterministic closes by the advisor are labelled as such and are NOT harness-verified.
+
+**Refresh-by:** 2026-11-05 (the Q3 print — 11/05 BMO per stockanalysis ESTIMATE, 11/06 per Market Chameleon estimate; NOT confirmed from the IR page on this pass — never clears FW-1.2 until confirmed).
+
+## Verdict summary
+
+**GROWTH: PASS, decisive (3-0s on SEC 8-K exhibits and the IR release).** **QUALITY: MARGINAL / INCOMPLETE** — the GAAP-vs-adjusted gap is large and hedge-driven (documented 3-0), but leverage, coverage, share count, dividend coverage and capex funding produced no surviving claims; advisor's aggregator close below fills part of it. **VALUE: NOT GRADED by the harness; advisor deterministic close = PASS on every construction (PEG 0.20 same-year / 0.66 next-FY / 0.37 three-year) — on NON-GAAP ADJUSTED consensus EPS from a single aggregator (8 analysts).** **RISK: NOT GRADED** — no surviving claim explains the ~36% drawdown from the 217.10 high; the next earnings date is unconfirmed.
+
+**GATE NOT CLOSED. Not own-worthy today.** Growth is real and contracted (Meta 20-yr >2,600 MW PJM nuclear PPAs; Helix/KKR/NVIDIA positioning); value is cheap on adjusted numbers; but the one question the screen actually asked — *why is it at a 52-week low with IV at its floor* — went unanswered, and the quality leg's leverage side is aggregator-only. A targeted lite follow-up on legs 3–4 (risk drivers + a named-source consensus check + net debt / coverage from the 10-Q) is required before any CSP or LEAP decision.
+
+## Findings (verified layer)
+
+| Leg | Finding | Confidence | Vote |
+|---|---|---|---|
+| GROWTH (near-term prints) | GROWTH (near-term prints): Q2 2026 Ongoing Operations Adjusted EBITDA was $1,767M vs $1,349M in Q2 2025 (+31%, 'more than 30% growth'), and FY2026 guidance was reaffirmed unchanged at $6.8-7.6B Adjusted EBITDA and $3.925-4.725B Adjusted FCF before growth (FCFbG). Note: reaffirmed, not raised; a separate claim that guidance was framed as 'exceeding the midpoint of original prior guidance' was refuted 0-3. | high | 3-0 on each of three merged claims |
+| GROWTH (forward trajectory) | GROWTH (forward trajectory): Vistra points to a 2027 Ongoing Operations Adjusted EBITDA 'midpoint opportunity range' of $7.4-7.8B, but this is explicitly not guidance, is based on Oct-31-2025 forward curves, and excludes both the pending Cogentrix acquisition and the Meta PPAs; the 2026 range likewise excludes Cogentrix and Meta. Against FY2025 Ongoing Operations Adjusted EBITDA of $5,912M, the 2026 midpoint ($7.2B) implies ~+22% and the 2027 midpoint ($7.6B) a further ~+6% before Meta/Cogentrix contribution (arithmetic is inferred from the disclosed figures, not stated by the company). | high | 3-0 (claims 0, 3, 5) |
+| GROWTH (contracted demand) | GROWTH (contracted demand): Meta signed 20-year PPAs for more than 2,600 MW of energy, capacity and uprates across Vistra's PJM nuclear fleet (2,176 MW from operating Perry and Davis-Besse plus 433 MW of uprates including Beaver Valley 1 and 2, per the IR release), the agreements support a subsequent 20-year license renewal for all four units, delivery begins late 2026 with full delivery by end-2027, and the contracts are expected to contribute to Adjusted EBITDA starting in 2027. Pricing was not disclosed in the surviving evidence. | high | 3-0 (claims 3, 4) |
+| GROWTH (data-center position | GROWTH (data-center positioning): Vistra formed Helix Digital Infrastructure with KKR, KIA and NVIDIA, with an initial Vistra commitment of up to $1.0B, and is positioned as Helix's 'preferred power provider' for data-center load. This is a positioning/capital commitment, not yet contracted MW or revenue. | high | 3-0 |
+| QUALITY (GAAP vs adjusted ga | QUALITY (GAAP vs adjusted gap): GAAP results are materially depressed by non-cash unrealized mark-to-market losses on hedges that settle in future years. Q2 2026 GAAP net income was $305M including a USD 472 million unrealized hedge loss (YoY net income down $22M 'driven primarily by an increase in unrealized mark-to-market losses of USD 488 million on derivative positions') against $1,767M adjusted EBITDA; FY2025 GAAP net income was $944M including an USD 808 million unrealized hedge loss against $5,912M adjusted EBITDA, with the ~$1.87B YoY net-income decline driven primarily by unrealized commodity-hedge losses. Unrealized losses on forward hedges imply forward power prices rose above hedged levels, i.e. the hedge book is doing its job; the volatility is a GAAP-optics issue, not a cash-quality issue, but it makes trailing GAAP P/E unusable for the VALUE leg. | high | 3-0 (claims 2, 5, 7) |
+| QUALITY (leverage, coverage, | QUALITY (leverage, coverage, share count, dividend, capex funding): NO surviving claim addresses net debt / adjusted EBITDA, interest coverage, share-count trend or buyback pace, dividend coverage, or how capex (including the up-to-$1.0B Helix commitment, Cogentrix acquisition, and nuclear uprates) is funded. The QUALITY leg therefore cannot be graded above MARGINAL/INCOMPLETE on this pass; the reaffirmed $3.925-4.725B FCFbG is the only cash-generation datapoint and, at the midpoint, is roughly 60% of guided adjusted EBITDA. | low | n/a (no claims surfaced) |
+| VALUE | VALUE: NO surviving claim supplies a named-source FY2026 or FY2027 forward EPS consensus, forward P/E, consensus EPS growth, or EV/EBITDA for VST or peers (CEG, NRG, TLN). A PEG against the ladder (<1.38 pass / 1.38-1.6 marginal / >1.6 fail) cannot be computed on either the next-fiscal-year or same-year construction. VALUE leg is NOT GRADED. Trailing GAAP P/E is not a usable substitute because of the hedge-driven GAAP distortion documented above. | low | n/a (no claims surfaced) |
+| RISK | RISK: NO surviving claim explains why VST is ~36% below its 52-week high (217.10) and ~4% above its 52-week low (132.66, 2026-05-19) at ~138 with a 30-day IV percentile rank of 0. None of the candidate drivers named in the question (power/natural-gas price moves, hyperscaler capex pullback or contract renegotiation, FERC co-location / PJM rulings, Texas legislation, nuclear outage or extension issues, hedging losses, dilution, litigation) was evidenced, and the next earnings date was not confirmed from the IR page. RISK leg is NOT GRADED. The only relevant negative signal in the surviving evidence is a search that found no Meta contract cancellation or renegotiation through mid-2026, which is mildly reassuring on hyperscaler-contract risk but does not explain the drawdown. | low | n/a (no claims surfaced) |
+| REFUTED, do not cite | REFUTED, do not cite: (a) that AWS signed a 20-year PPA for ~3,800 MW of Comanche Peak nuclear output plus a 200 MW Oak Hill Solar PPA (0-3); (b) that FY2026 guidance was framed as exceeding the midpoint of original prior guidance (0-3). Two other refuted items were duplicates of confirmed figures that failed only on an added 'driven partly by hyperscaler demand' inference. Consequently the Comanche Peak / ERCOT contracting picture, and the nuclear-fleet economics generally, remain unevidenced on this pass. | high | 0-3 (refuted) |
+
+**Sources (verified findings):** https://investor.vistracorp.com/2026-08-07-Vistra-Reports-Second-Quarter-2026-Results; https://www.fool.com/earnings/call-transcripts/2026/08/14/vistra-vst-q2-2026-earnings-call-transcript/; https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000017/vistra-20260630xearningsre.htm; https://www.sec.gov/Archives/edgar/data/1692819/000119312526073364/d21122dex991.htm
+
+**Killed (do not cite):** Vistra's Q2 2026 Ongoing Operations Adjusted EBITDA was $1,767 million, up from $1,349 million in Q2 2025 (more than 30% growth), driven partly by hyperscaler/d (0-3) · The gap between Vistra's GAAP net income ($305 million) and its adjusted EBITDA figures in Q2 2026 was driven substantially by a large unrealized hedge mark-to- (0-3) · Amazon Web Services (AWS) signed a 20-year PPA tied to Comanche Peak nuclear generation for approximately 3,800 megawatts, plus a separate PPA for the 200-MW Oa (0-3) · Vistra guided FY2026 Ongoing Operations Adjusted EBITDA to a range of $6,800-$7,600 million and Adjusted FCF before growth to $3,925-$4,725 million, both framed (0-3)
+
+## Deterministic close (advisor, 2026-09-24, same session — NOT harness-verified)
+
+**Value inputs (named):** stockanalysis.com (S&P Global Market Intelligence / TipRanks), forecast page updated 2026-09-18, statistics 2026-09-24; spot 138.21. FY2025 adjusted EPS 4.76; FY2026 consensus 8.62 (+81.0%, 8 analysts, range 8.11–9.11); FY2027 consensus 10.37 (+20.3%); 3-yr EPS growth forecast 35.76%. Forward P/E 16.04 (FY26) / 13.3 (FY27 on spot). Site PEG 0.39. EV/EBITDA 10.04 (TTM). **EPS and forward P/E are non-GAAP adjusted (site note) — the hedge-driven GAAP gap the harness documented is exactly why; GAAP TTM EPS is 5.87 (P/E 23.6).**
+
+| Variant | Forward P/E | Growth | PEG | Ladder |
+|---|---|---|---|---|
+| Same-year (FY26 8.62 vs FY25 4.76) | 16.0 | +81.0% | 0.20 | PASS |
+| Next-FY (FY27 10.37) | 13.3 | +20.3% | 0.66 | PASS |
+| 3-year forward (FY27 P/E on 35.8% 3y growth) | 13.3 | +35.8% | 0.37 | PASS |
+
+Reading: cheap on every construction, but the +81% FY26 EPS step is the adjusted-EBITDA ramp (FY25 5,912M -> FY26 guide midpoint 7,200M, +22%) amplified by leverage and a low FY25 base — the same-year PEG flatters; the next-FY 0.66 is the conservative number and still passes. Peer EV/EBITDA (CEG/NRG/TLN) was NOT pulled — open.
+
+**Quality close (aggregator, single source):** total debt $20.51B vs cash $0.44B -> net debt $20.07B; debt / EBITDA 3.09x; interest coverage 3.81x; shares outstanding 335.6M, +0.45% YoY (-0.77% QoQ) — no net buyback; dividend $0.92 (0.67% yield), payout 15.6% of earnings / 13.6% of FCF — covered; TTM OCF $5.12B, capex $2.87B, FCF $2.26B (FCF margin 11.7%); ROIC 9.7% vs WACC 9.5% — thin spread; Piotroski 5. Reading: MARGINAL stands — leveraged merchant generator with a covered dividend, a flat share count and a capex program (Helix up to $1.0B, Cogentrix, uprates) whose funding the harness could not evidence.
+
+**Risk close:** NOT CLOSED. The drawdown driver is unknown to this pass; MC technical reads 'Downtrend'; RSI 42; price below the 50d (145.9) and 200d (155.8); 52-week change -32.4%; short interest 3.2% of float (rising from 8.68M to 10.78M month-over-month — a mild negative signal, aggregator-sourced). The AWS/Comanche Peak PPA claim was REFUTED 0-3 — the ERCOT contracting picture is unevidenced.
+
+## Vehicle readiness (Polygon delayed, 2026-09-24 — finds only, no proposal)
+
+- LEAP: deep-ITM implied vol runs in the high-50s, so the B-007 vol-extrinsic screen passes only at the top of the delta band (roughly the 0.87-0.90 extension, Dec-2028 and Jun-2028 low strikes) and fails at 0.85 delta and below. Extension-band entries only; liquidity is thin except the deepest Dec-2028 strike.
+- CSP: the 0.13-delta Oct-16 strike annualizes in the low teens on its strike-x-100 collateral with a roughly 10% breakeven cushion; the 0.24-delta strike roughly doubles that. Either strike's collateral is a full-size position (strike x 100). 30-day expected move about +/-11%. HV30 in the standard sizing bucket.
+
+## Open questions
+
+- What are the named-source (e.g. FactSet/LSEG/Zacks via a dated page) FY2026 and FY2027 consensus EPS and forward P/E for VST, so a PEG can be computed on both the next-fiscal-year and same-year constructions against the 1.38/1.6 ladder, and how does EV/EBITDA compare to CEG, NRG and TLN?
+- What drove the ~36% drawdown from 217.10 to ~138 between the high and 2026-05-19, and has the driver (forward power/gas curve decline, PJM capacity-auction outcome, FERC co-location ruling, hyperscaler capex commentary, dilution from Cogentrix financing, or other) resolved or persisted through September 2026?
+- What are Vistra's current net debt / adjusted EBITDA, interest coverage, diluted share-count trend and buyback authorization remaining, dividend coverage, and the funding plan for Cogentrix, the up-to-$1.0B Helix commitment and nuclear uprate capex, from the latest 10-Q?
+- Does an AWS (or other hyperscaler) PPA tied to Comanche Peak actually exist in any primary filing, what are the ERCOT-side nuclear and gas fleet economics, and what is the confirmed Q3 2026 earnings date on the Vistra IR page?
+- (caveat) T
+- (caveat) i
+- (caveat) m
+- (caveat) e
+- (caveat) -
+- (caveat) s
+- (caveat) e
+- (caveat) n
+- (caveat) s
+- (caveat) i
+- (caveat) t
+- (caveat) i
+- (caveat) v
+- (caveat) i
+- (caveat) t
+- (caveat) y
+- (caveat) :
+- (caveat)  
+- (caveat) a
+- (caveat) l
+- (caveat) l
+- (caveat)  
+- (caveat) f
+- (caveat) i
+- (caveat) n
+- (caveat) a
+- (caveat) n
+- (caveat) c
+- (caveat) i
+- (caveat) a
+- (caveat) l
+- (caveat)  
+- (caveat) f
+- (caveat) i
+- (caveat) g
+- (caveat) u
+- (caveat) r
+- (caveat) e
+- (caveat) s
+- (caveat)  
+- (caveat) a
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) f
+- (caveat) r
+- (caveat) o
+- (caveat) m
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) Q
+- (caveat) 2
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) l
+- (caveat) e
+- (caveat) a
+- (caveat) s
+- (caveat) e
+- (caveat)  
+- (caveat) (
+- (caveat) A
+- (caveat) u
+- (caveat) g
+- (caveat)  
+- (caveat) 7
+- (caveat) ,
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat) )
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) F
+- (caveat) Y
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 5
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) l
+- (caveat) e
+- (caveat) a
+- (caveat) s
+- (caveat) e
+- (caveat)  
+- (caveat) (
+- (caveat) F
+- (caveat) e
+- (caveat) b
+- (caveat)  
+- (caveat) 2
+- (caveat) 6
+- (caveat) ,
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat) )
+- (caveat) ;
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) n
+- (caveat) e
+- (caveat) x
+- (caveat) t
+- (caveat)  
+- (caveat) q
+- (caveat) u
+- (caveat) a
+- (caveat) r
+- (caveat) t
+- (caveat) e
+- (caveat) r
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) p
+- (caveat) r
+- (caveat) i
+- (caveat) n
+- (caveat) t
+- (caveat)  
+- (caveat) (
+- (caveat) Q
+- (caveat) 3
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat) ,
+- (caveat)  
+- (caveat) l
+- (caveat) i
+- (caveat) k
+- (caveat) e
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) e
+- (caveat) a
+- (caveat) r
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) N
+- (caveat) o
+- (caveat) v
+- (caveat) e
+- (caveat) m
+- (caveat) b
+- (caveat) e
+- (caveat) r
+- (caveat) )
+- (caveat)  
+- (caveat) w
+- (caveat) i
+- (caveat) l
+- (caveat) l
+- (caveat)  
+- (caveat) s
+- (caveat) u
+- (caveat) p
+- (caveat) e
+- (caveat) r
+- (caveat) s
+- (caveat) e
+- (caveat) d
+- (caveat) e
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat) m
+- (caveat) ,
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) e
+- (caveat) a
+- (caveat) r
+- (caveat) n
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat) s
+- (caveat)  
+- (caveat) d
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat)  
+- (caveat) w
+- (caveat) a
+- (caveat) s
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat) t
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) n
+- (caveat) f
+- (caveat) i
+- (caveat) r
+- (caveat) m
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) f
+- (caveat) r
+- (caveat) o
+- (caveat) m
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) I
+- (caveat) R
+- (caveat)  
+- (caveat) p
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat) .
+- (caveat)  
+- (caveat) O
+- (caveat) n
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) t
+- (caveat) w
+- (caveat) o
+- (caveat)  
+- (caveat) o
+- (caveat) f
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) f
+- (caveat) o
+- (caveat) u
+- (caveat) r
+- (caveat)  
+- (caveat) g
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat)  
+- (caveat) l
+- (caveat) e
+- (caveat) g
+- (caveat) s
+- (caveat)  
+- (caveat) p
+- (caveat) r
+- (caveat) o
+- (caveat) d
+- (caveat) u
+- (caveat) c
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) e
+- (caveat) v
+- (caveat) i
+- (caveat) d
+- (caveat) e
+- (caveat) n
+- (caveat) c
+- (caveat) e
+- (caveat) :
+- (caveat)  
+- (caveat) G
+- (caveat) R
+- (caveat) O
+- (caveat) W
+- (caveat) T
+- (caveat) H
+- (caveat)  
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) w
+- (caveat) e
+- (caveat) l
+- (caveat) l
+- (caveat)  
+- (caveat) s
+- (caveat) u
+- (caveat) p
+- (caveat) p
+- (caveat) o
+- (caveat) r
+- (caveat) t
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) b
+- (caveat) y
+- (caveat)  
+- (caveat) S
+- (caveat) E
+- (caveat) C
+- (caveat)  
+- (caveat) 8
+- (caveat) -
+- (caveat) K
+- (caveat)  
+- (caveat) e
+- (caveat) x
+- (caveat) h
+- (caveat) i
+- (caveat) b
+- (caveat) i
+- (caveat) t
+- (caveat) s
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) m
+- (caveat) p
+- (caveat) a
+- (caveat) n
+- (caveat) y
+- (caveat)  
+- (caveat) I
+- (caveat) R
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) l
+- (caveat) e
+- (caveat) a
+- (caveat) s
+- (caveat) e
+- (caveat) s
+- (caveat)  
+- (caveat) (
+- (caveat) a
+- (caveat) l
+- (caveat) l
+- (caveat)  
+- (caveat) 3
+- (caveat) -
+- (caveat) 0
+- (caveat)  
+- (caveat) v
+- (caveat) o
+- (caveat) t
+- (caveat) e
+- (caveat) s
+- (caveat) )
+- (caveat) ;
+- (caveat)  
+- (caveat) Q
+- (caveat) U
+- (caveat) A
+- (caveat) L
+- (caveat) I
+- (caveat) T
+- (caveat) Y
+- (caveat)  
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) s
+- (caveat) u
+- (caveat) p
+- (caveat) p
+- (caveat) o
+- (caveat) r
+- (caveat) t
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) G
+- (caveat) A
+- (caveat) A
+- (caveat) P
+- (caveat) -
+- (caveat) v
+- (caveat) s
+- (caveat) -
+- (caveat) a
+- (caveat) d
+- (caveat) j
+- (caveat) u
+- (caveat) s
+- (caveat) t
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) q
+- (caveat) u
+- (caveat) e
+- (caveat) s
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat) ,
+- (caveat)  
+- (caveat) w
+- (caveat) i
+- (caveat) t
+- (caveat) h
+- (caveat)  
+- (caveat) l
+- (caveat) e
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat) ,
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat) ,
+- (caveat)  
+- (caveat) s
+- (caveat) h
+- (caveat) a
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) u
+- (caveat) n
+- (caveat) t
+- (caveat) ,
+- (caveat)  
+- (caveat) d
+- (caveat) i
+- (caveat) v
+- (caveat) i
+- (caveat) d
+- (caveat) e
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) c
+- (caveat) a
+- (caveat) p
+- (caveat) e
+- (caveat) x
+- (caveat)  
+- (caveat) f
+- (caveat) u
+- (caveat) n
+- (caveat) d
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat)  
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat) i
+- (caveat) r
+- (caveat) e
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) u
+- (caveat) n
+- (caveat) e
+- (caveat) v
+- (caveat) i
+- (caveat) d
+- (caveat) e
+- (caveat) n
+- (caveat) c
+- (caveat) e
+- (caveat) d
+- (caveat) ;
+- (caveat)  
+- (caveat) V
+- (caveat) A
+- (caveat) L
+- (caveat) U
+- (caveat) E
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) R
+- (caveat) I
+- (caveat) S
+- (caveat) K
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) t
+- (caveat) u
+- (caveat) r
+- (caveat) n
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) z
+- (caveat) e
+- (caveat) r
+- (caveat) o
+- (caveat)  
+- (caveat) s
+- (caveat) u
+- (caveat) r
+- (caveat) v
+- (caveat) i
+- (caveat) v
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat)  
+- (caveat) c
+- (caveat) l
+- (caveat) a
+- (caveat) i
+- (caveat) m
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) s
+- (caveat) o
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat)  
+- (caveat) P
+- (caveat) E
+- (caveat) G
+- (caveat) ,
+- (caveat)  
+- (caveat) f
+- (caveat) o
+- (caveat) r
+- (caveat) w
+- (caveat) a
+- (caveat) r
+- (caveat) d
+- (caveat)  
+- (caveat) P
+- (caveat) /
+- (caveat) E
+- (caveat) ,
+- (caveat)  
+- (caveat) E
+- (caveat) V
+- (caveat) /
+- (caveat) E
+- (caveat) B
+- (caveat) I
+- (caveat) T
+- (caveat) D
+- (caveat) A
+- (caveat) ,
+- (caveat)  
+- (caveat) o
+- (caveat) r
+- (caveat)  
+- (caveat) d
+- (caveat) r
+- (caveat) a
+- (caveat) w
+- (caveat) d
+- (caveat) o
+- (caveat) w
+- (caveat) n
+- (caveat) -
+- (caveat) d
+- (caveat) r
+- (caveat) i
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat)  
+- (caveat) s
+- (caveat) t
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat) m
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat)  
+- (caveat) c
+- (caveat) a
+- (caveat) n
+- (caveat)  
+- (caveat) b
+- (caveat) e
+- (caveat)  
+- (caveat) m
+- (caveat) a
+- (caveat) d
+- (caveat) e
+- (caveat)  
+- (caveat) w
+- (caveat) i
+- (caveat) t
+- (caveat) h
+- (caveat) o
+- (caveat) u
+- (caveat) t
+- (caveat)  
+- (caveat) v
+- (caveat) i
+- (caveat) o
+- (caveat) l
+- (caveat) a
+- (caveat) t
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat) -
+- (caveat) g
+- (caveat) u
+- (caveat) e
+- (caveat) s
+- (caveat) s
+- (caveat)  
+- (caveat) r
+- (caveat) u
+- (caveat) l
+- (caveat) e
+- (caveat) .
+- (caveat)  
+- (caveat) T
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 7
+- (caveat)  
+- (caveat) $
+- (caveat) 7
+- (caveat) .
+- (caveat) 4
+- (caveat) -
+- (caveat) 7
+- (caveat) .
+- (caveat) 8
+- (caveat) B
+- (caveat)  
+- (caveat) f
+- (caveat) i
+- (caveat) g
+- (caveat) u
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) a
+- (caveat)  
+- (caveat) m
+- (caveat) a
+- (caveat) n
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat) m
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat)  
+- (caveat) '
+- (caveat) m
+- (caveat) i
+- (caveat) d
+- (caveat) p
+- (caveat) o
+- (caveat) i
+- (caveat) n
+- (caveat) t
+- (caveat)  
+- (caveat) o
+- (caveat) p
+- (caveat) p
+- (caveat) o
+- (caveat) r
+- (caveat) t
+- (caveat) u
+- (caveat) n
+- (caveat) i
+- (caveat) t
+- (caveat) y
+- (caveat) '
+- (caveat)  
+- (caveat) b
+- (caveat) a
+- (caveat) s
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) O
+- (caveat) c
+- (caveat) t
+- (caveat) -
+- (caveat) 3
+- (caveat) 1
+- (caveat) -
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 5
+- (caveat)  
+- (caveat) c
+- (caveat) u
+- (caveat) r
+- (caveat) v
+- (caveat) e
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat) t
+- (caveat)  
+- (caveat) g
+- (caveat) u
+- (caveat) i
+- (caveat) d
+- (caveat) a
+- (caveat) n
+- (caveat) c
+- (caveat) e
+- (caveat) ,
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) b
+- (caveat) o
+- (caveat) t
+- (caveat) h
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 7
+- (caveat)  
+- (caveat) r
+- (caveat) a
+- (caveat) n
+- (caveat) g
+- (caveat) e
+- (caveat) s
+- (caveat)  
+- (caveat) e
+- (caveat) x
+- (caveat) c
+- (caveat) l
+- (caveat) u
+- (caveat) d
+- (caveat) e
+- (caveat)  
+- (caveat) M
+- (caveat) e
+- (caveat) t
+- (caveat) a
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) C
+- (caveat) o
+- (caveat) g
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat) r
+- (caveat) i
+- (caveat) x
+- (caveat) ;
+- (caveat)  
+- (caveat) t
+- (caveat) r
+- (caveat) e
+- (caveat) a
+- (caveat) t
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) g
+- (caveat) r
+- (caveat) o
+- (caveat) w
+- (caveat) t
+- (caveat) h
+- (caveat)  
+- (caveat) t
+- (caveat) r
+- (caveat) a
+- (caveat) j
+- (caveat) e
+- (caveat) c
+- (caveat) t
+- (caveat) o
+- (caveat) r
+- (caveat) y
+- (caveat)  
+- (caveat) a
+- (caveat) s
+- (caveat)  
+- (caveat) '
+- (caveat) r
+- (caveat) e
+- (caveat) a
+- (caveat) f
+- (caveat) f
+- (caveat) i
+- (caveat) r
+- (caveat) m
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) p
+- (caveat) l
+- (caveat) u
+- (caveat) s
+- (caveat)  
+- (caveat) u
+- (caveat) n
+- (caveat) m
+- (caveat) o
+- (caveat) d
+- (caveat) e
+- (caveat) l
+- (caveat) l
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) u
+- (caveat) p
+- (caveat) s
+- (caveat) i
+- (caveat) d
+- (caveat) e
+- (caveat) '
+- (caveat) ,
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat) t
+- (caveat)  
+- (caveat) '
+- (caveat) r
+- (caveat) a
+- (caveat) i
+- (caveat) s
+- (caveat) e
+- (caveat) d
+- (caveat) '
+- (caveat) .
+- (caveat)  
+- (caveat) T
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) p
+- (caveat) e
+- (caveat) r
+- (caveat) c
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat)  
+- (caveat) g
+- (caveat) r
+- (caveat) o
+- (caveat) w
+- (caveat) t
+- (caveat) h
+- (caveat)  
+- (caveat) a
+- (caveat) r
+- (caveat) i
+- (caveat) t
+- (caveat) h
+- (caveat) m
+- (caveat) e
+- (caveat) t
+- (caveat) i
+- (caveat) c
+- (caveat)  
+- (caveat) (
+- (caveat) F
+- (caveat) Y
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 5
+- (caveat)  
+- (caveat) t
+- (caveat) o
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat)  
+- (caveat) m
+- (caveat) i
+- (caveat) d
+- (caveat) p
+- (caveat) o
+- (caveat) i
+- (caveat) n
+- (caveat) t
+- (caveat) ,
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 6
+- (caveat)  
+- (caveat) t
+- (caveat) o
+- (caveat)  
+- (caveat) 2
+- (caveat) 0
+- (caveat) 2
+- (caveat) 7
+- (caveat)  
+- (caveat) m
+- (caveat) i
+- (caveat) d
+- (caveat) p
+- (caveat) o
+- (caveat) i
+- (caveat) n
+- (caveat) t
+- (caveat) )
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) F
+- (caveat) C
+- (caveat) F
+- (caveat) b
+- (caveat) G
+- (caveat) /
+- (caveat) E
+- (caveat) B
+- (caveat) I
+- (caveat) T
+- (caveat) D
+- (caveat) A
+- (caveat)  
+- (caveat) r
+- (caveat) a
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat)  
+- (caveat) a
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) i
+- (caveat) n
+- (caveat) f
+- (caveat) e
+- (caveat) r
+- (caveat) e
+- (caveat) n
+- (caveat) c
+- (caveat) e
+- (caveat) s
+- (caveat)  
+- (caveat) f
+- (caveat) r
+- (caveat) o
+- (caveat) m
+- (caveat)  
+- (caveat) d
+- (caveat) i
+- (caveat) s
+- (caveat) c
+- (caveat) l
+- (caveat) o
+- (caveat) s
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) n
+- (caveat) u
+- (caveat) m
+- (caveat) b
+- (caveat) e
+- (caveat) r
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat) t
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) m
+- (caveat) p
+- (caveat) a
+- (caveat) n
+- (caveat) y
+- (caveat)  
+- (caveat) s
+- (caveat) t
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat) m
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) m
+- (caveat) u
+- (caveat) s
+- (caveat) t
+- (caveat)  
+- (caveat) b
+- (caveat) e
+- (caveat)  
+- (caveat) t
+- (caveat) a
+- (caveat) g
+- (caveat) g
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) s
+- (caveat) o
+- (caveat) u
+- (caveat) r
+- (caveat) c
+- (caveat) e
+- (caveat) =
+- (caveat) i
+- (caveat) n
+- (caveat) f
+- (caveat) e
+- (caveat) r
+- (caveat) r
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) i
+- (caveat) f
+- (caveat)  
+- (caveat) w
+- (caveat) r
+- (caveat) i
+- (caveat) t
+- (caveat) t
+- (caveat) e
+- (caveat) n
+- (caveat)  
+- (caveat) t
+- (caveat) o
+- (caveat)  
+- (caveat) m
+- (caveat) e
+- (caveat) m
+- (caveat) o
+- (caveat) r
+- (caveat) y
+- (caveat) .
+- (caveat)  
+- (caveat) T
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) M
+- (caveat) o
+- (caveat) t
+- (caveat) l
+- (caveat) e
+- (caveat) y
+- (caveat)  
+- (caveat) F
+- (caveat) o
+- (caveat) o
+- (caveat) l
+- (caveat)  
+- (caveat) t
+- (caveat) r
+- (caveat) a
+- (caveat) n
+- (caveat) s
+- (caveat) c
+- (caveat) r
+- (caveat) i
+- (caveat) p
+- (caveat) t
+- (caveat)  
+- (caveat) c
+- (caveat) l
+- (caveat) a
+- (caveat) i
+- (caveat) m
+- (caveat) s
+- (caveat)  
+- (caveat) (
+- (caveat) [
+- (caveat) 6
+- (caveat) ]
+- (caveat) ,
+- (caveat)  
+- (caveat) [
+- (caveat) 7
+- (caveat) ]
+- (caveat) )
+- (caveat)  
+- (caveat) a
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) s
+- (caveat) e
+- (caveat) c
+- (caveat) o
+- (caveat) n
+- (caveat) d
+- (caveat) a
+- (caveat) r
+- (caveat) y
+- (caveat)  
+- (caveat) a
+- (caveat) n
+- (caveat) d
+- (caveat)  
+- (caveat) w
+- (caveat) e
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) t
+- (caveat) a
+- (caveat) i
+- (caveat) n
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat) l
+- (caveat) y
+- (caveat)  
+- (caveat) b
+- (caveat) e
+- (caveat) c
+- (caveat) a
+- (caveat) u
+- (caveat) s
+- (caveat) e
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat) y
+- (caveat)  
+- (caveat) d
+- (caveat) u
+- (caveat) p
+- (caveat) l
+- (caveat) i
+- (caveat) c
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat)  
+- (caveat) p
+- (caveat) r
+- (caveat) i
+- (caveat) m
+- (caveat) a
+- (caveat) r
+- (caveat) y
+- (caveat) -
+- (caveat) s
+- (caveat) o
+- (caveat) u
+- (caveat) r
+- (caveat) c
+- (caveat) e
+- (caveat)  
+- (caveat) f
+- (caveat) i
+- (caveat) g
+- (caveat) u
+- (caveat) r
+- (caveat) e
+- (caveat) s
+- (caveat)  
+- (caveat) e
+- (caveat) x
+- (caveat) a
+- (caveat) c
+- (caveat) t
+- (caveat) l
+- (caveat) y
+- (caveat) ;
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat) y
+- (caveat)  
+- (caveat) a
+- (caveat) d
+- (caveat) d
+- (caveat)  
+- (caveat) n
+- (caveat) o
+- (caveat)  
+- (caveat) i
+- (caveat) n
+- (caveat) d
+- (caveat) e
+- (caveat) p
+- (caveat) e
+- (caveat) n
+- (caveat) d
+- (caveat) e
+- (caveat) n
+- (caveat) t
+- (caveat)  
+- (caveat) i
+- (caveat) n
+- (caveat) f
+- (caveat) o
+- (caveat) r
+- (caveat) m
+- (caveat) a
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat) .
+- (caveat)  
+- (caveat) N
+- (caveat) o
+- (caveat)  
+- (caveat) P
+- (caveat) J
+- (caveat) M
+- (caveat) /
+- (caveat) E
+- (caveat) R
+- (caveat) C
+- (caveat) O
+- (caveat) T
+- (caveat)  
+- (caveat) c
+- (caveat) a
+- (caveat) p
+- (caveat) a
+- (caveat) c
+- (caveat) i
+- (caveat) t
+- (caveat) y
+- (caveat) -
+- (caveat) a
+- (caveat) u
+- (caveat) c
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) s
+- (caveat) u
+- (caveat) l
+- (caveat) t
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) n
+- (caveat) a
+- (caveat) t
+- (caveat) u
+- (caveat) r
+- (caveat) a
+- (caveat) l
+- (caveat) -
+- (caveat) g
+- (caveat) a
+- (caveat) s
+- (caveat)  
+- (caveat) o
+- (caveat) r
+- (caveat)  
+- (caveat) p
+- (caveat) o
+- (caveat) w
+- (caveat) e
+- (caveat) r
+- (caveat) -
+- (caveat) p
+- (caveat) r
+- (caveat) i
+- (caveat) c
+- (caveat) e
+- (caveat)  
+- (caveat) d
+- (caveat) a
+- (caveat) t
+- (caveat) a
+- (caveat) ,
+- (caveat)  
+- (caveat) F
+- (caveat) E
+- (caveat) R
+- (caveat) C
+- (caveat) /
+- (caveat) P
+- (caveat) J
+- (caveat) M
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) -
+- (caveat) l
+- (caveat) o
+- (caveat) c
+- (caveat) a
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) r
+- (caveat) u
+- (caveat) l
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat) s
+- (caveat) ,
+- (caveat)  
+- (caveat) T
+- (caveat) e
+- (caveat) x
+- (caveat) a
+- (caveat) s
+- (caveat)  
+- (caveat) l
+- (caveat) e
+- (caveat) g
+- (caveat) i
+- (caveat) s
+- (caveat) l
+- (caveat) a
+- (caveat) t
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat) ,
+- (caveat)  
+- (caveat) o
+- (caveat) r
+- (caveat)  
+- (caveat) n
+- (caveat) u
+- (caveat) c
+- (caveat) l
+- (caveat) e
+- (caveat) a
+- (caveat) r
+- (caveat)  
+- (caveat) o
+- (caveat) u
+- (caveat) t
+- (caveat) a
+- (caveat) g
+- (caveat) e
+- (caveat) /
+- (caveat) e
+- (caveat) x
+- (caveat) t
+- (caveat) e
+- (caveat) n
+- (caveat) s
+- (caveat) i
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) n
+- (caveat) e
+- (caveat) w
+- (caveat) s
+- (caveat)  
+- (caveat) w
+- (caveat) e
+- (caveat) r
+- (caveat) e
+- (caveat)  
+- (caveat) e
+- (caveat) v
+- (caveat) i
+- (caveat) d
+- (caveat) e
+- (caveat) n
+- (caveat) c
+- (caveat) e
+- (caveat) d
+- (caveat) .
+- (caveat)  
+- (caveat) T
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) f
+- (caveat) u
+- (caveat) t
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) A
+- (caveat) W
+- (caveat) S
+- (caveat) /
+- (caveat) C
+- (caveat) o
+- (caveat) m
+- (caveat) a
+- (caveat) n
+- (caveat) c
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) P
+- (caveat) e
+- (caveat) a
+- (caveat) k
+- (caveat)  
+- (caveat) P
+- (caveat) P
+- (caveat) A
+- (caveat)  
+- (caveat) c
+- (caveat) l
+- (caveat) a
+- (caveat) i
+- (caveat) m
+- (caveat)  
+- (caveat) m
+- (caveat) e
+- (caveat) a
+- (caveat) n
+- (caveat) s
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) T
+- (caveat) e
+- (caveat) x
+- (caveat) a
+- (caveat) s
+- (caveat)  
+- (caveat) n
+- (caveat) u
+- (caveat) c
+- (caveat) l
+- (caveat) e
+- (caveat) a
+- (caveat) r
+- (caveat)  
+- (caveat) c
+- (caveat) o
+- (caveat) n
+- (caveat) t
+- (caveat) r
+- (caveat) a
+- (caveat) c
+- (caveat) t
+- (caveat) i
+- (caveat) n
+- (caveat) g
+- (caveat)  
+- (caveat) s
+- (caveat) t
+- (caveat) o
+- (caveat) r
+- (caveat) y
+- (caveat)  
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) u
+- (caveat) n
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat) i
+- (caveat) f
+- (caveat) i
+- (caveat) e
+- (caveat) d
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) p
+- (caveat) a
+- (caveat) s
+- (caveat) s
+- (caveat) .
+- (caveat)  
+- (caveat) T
+- (caveat) h
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) r
+- (caveat) e
+- (caveat) p
+- (caveat) o
+- (caveat) r
+- (caveat) t
+- (caveat)  
+- (caveat) i
+- (caveat) s
+- (caveat)  
+- (caveat) a
+- (caveat) d
+- (caveat) v
+- (caveat) i
+- (caveat) s
+- (caveat) o
+- (caveat) r
+- (caveat) y
+- (caveat)  
+- (caveat) i
+- (caveat) n
+- (caveat) p
+- (caveat) u
+- (caveat) t
+- (caveat)  
+- (caveat) o
+- (caveat) n
+- (caveat) l
+- (caveat) y
+- (caveat) ;
+- (caveat)  
+- (caveat) t
+- (caveat) h
+- (caveat) e
+- (caveat)  
+- (caveat) o
+- (caveat) w
+- (caveat) n
+- (caveat) e
+- (caveat) r
+- (caveat) '
+- (caveat) s
+- (caveat)  
+- (caveat) g
+- (caveat) u
+- (caveat) a
+- (caveat) r
+- (caveat) d
+- (caveat) r
+- (caveat) a
+- (caveat) i
+- (caveat) l
+- (caveat)  
+- (caveat) (
+- (caveat) n
+- (caveat) e
+- (caveat) v
+- (caveat) e
+- (caveat) r
+- (caveat)  
+- (caveat) p
+- (caveat) l
+- (caveat) a
+- (caveat) c
+- (caveat) e
+- (caveat) ,
+- (caveat)  
+- (caveat) r
+- (caveat) o
+- (caveat) u
+- (caveat) t
+- (caveat) e
+- (caveat)  
+- (caveat) o
+- (caveat) r
+- (caveat)  
+- (caveat) s
+- (caveat) i
+- (caveat) m
+- (caveat) u
+- (caveat) l
+- (caveat) a
+- (caveat) t
+- (caveat) e
+- (caveat)  
+- (caveat) a
+- (caveat)  
+- (caveat) t
+- (caveat) r
+- (caveat) a
+- (caveat) d
+- (caveat) e
+- (caveat) )
+- (caveat)  
+- (caveat) a
+- (caveat) p
+- (caveat) p
+- (caveat) l
+- (caveat) i
+- (caveat) e
+- (caveat) s
+- (caveat) .
+- WHY the 36% drawdown (power/gas curves, PJM/FERC co-location rulings, hyperscaler capex, hedging, Texas legislation) — the screen's actual question, unanswered.
+- Confirmed Q3 earnings date from the IR page.
+- Net debt / adjusted EBITDA and interest coverage from the 10-Q (not an aggregator); capex funding plan for Helix + Cogentrix + uprates.
+- Peer EV/EBITDA vs CEG / NRG / TLN.
+- A second named consensus source for FY26/FY27 EPS (the ZETA-trap check on the adjusted basis).
+
+
+---
+
+## Addendum 2026-09-24 — RISK-leg follow-up (lite, wf_2c1195d6-122, 58 agents, 0 errors; 15 sources, 58 claims extracted, 12 verified: 12 confirmed / 0 killed / 0 unadjudicated)
+
+**Harness grade: RISK MARGINAL** — balance-sheet sub-leg PASS on primary sources; drawdown-cause sub-leg UNRESOLVED (zero surviving claims, second run in a row); earnings date NOT confirmed on the IR site; valuation cross-check not completed.
+
+### Verified findings
+
+| # | Finding | Confidence | Vote |
+|---|---|---|---|
+| 0 | Balance-sheet leverage is moderate and fully disclosed: as of 2026-06-30 Vistra reported total debt of USD 19,044M (of which USD 17,650M senior unsecured notes, USD 0 drawn on funded revolving credit facilities), net debt of USD 18,609M before cash margin deposits (2.6x) and USD 17,295M after cash margin deposits (2.4x), both against the USD 7,200M FY2026 Ongoing Adj. EBITDA guidance midpoint; total available liquidity was ~USD 6,295M (USD 435M cash + USD 4,408M corporate revolver + USD 1,452M commodity-linked revolver availability). | high | 3-0, 3-0, 3-0 (three merged claims, all primary) |
+| 1 | Vistra holds investment-grade issuer ratings from two agencies: S&P upgraded to BBB- (from BB+, stable outlook) on 2025-12-02, and Fitch upgraded the long-term IDR to BBB- announced 2026-03-17 (rating action dated 2026-03-16); S&P also upgraded the senior notes on 2026-03-20. No downgrade, negative outlook, or rating retraction was found through 2026-09-24. | high | 3-0, 3-0 (two merged claims, primary) |
+| 2 | Known incremental funding commitments that will lift leverage from the 2.4x base: (a) the Cogentrix Energy acquisition (announced 2026-01-05; ~USD 2.3B cash plus assumption of ~USD 1.5B Cogentrix debt plus 5M Vistra shares) received FERC approval on 2026-08-06 over PJM/ISO-NE market-monitor concerns and is still pending close, expected late 2026, subject to HSR and customary conditions; (b) Vistra committed up to USD 1.0B to the Helix Digital Infrastructure JV with KKR, KIA and NVIDIA, reportedly structured as USD 500M initial plus USD 500M contingent on Helix meeting commercial power-supply milestones for Vistra generation assets. | high | 3-0, 3-0, 3-0 (three merged claims, primary + independent trade press) |
+| 3 | The next earnings date is NOT confirmed by a primary source: as of 2026-09-24 Vistra's IR news page and events page carry no Q3 2026 earnings-date announcement (the latest is 'Vistra to Report Second Quarter Results on Aug. 7, 2026', dated 2026-07-06), the events page shows 'No events to display', and no 8-K announcing a Q3 date was found on EDGAR. Aggregators (TipRanks, Nasdaq, MarketFairValue) list 2026-11-05, which the research brief explicitly excludes as confirmation. | high | 3-0 (primary) |
+| 4 | The only regulatory driver that survived is FERC's 2025-12-18 order finding PJM's tariff for co-located generation and load unjust and unreasonable (lacking clear rates, terms and conditions) and finding that PJM's practice of netting behind-the-meter co-located load against generator output violates cost-causation principles; the netting finding was affirmed on rehearing 2026-06-18. The order is NOT VST-specific (the cited source names neither Vistra, Comanche Peak, Talen nor Susquehanna), and Bloomberg Law characterized the same order as a 'major positive' for Vistra/Talen because it created expedited co-location pathways. It therefore cannot be cited as a dated cause of VST's decline. | medium | 2-1 (netting/cost-causation), 3-0 (order date/substance), 3-0 (no VST mention in Akerman source); all secondary |
+| 5 | DRAWDOWN CAUSE UNRESOLVED: no claim survived verification on why VST trades ~138 (~36% below the 217.10 52-week high, ~4% above the 132.66 low of 2026-05-19). None of the candidate drivers in the brief (ERCOT/PJM forward power and gas curves, PJM capacity-auction outcomes or price caps, Texas large-load/SB6-type legislation, hyperscaler capex slowdown or contract renegotiation, nuclear outages or license issues at Comanche Peak/Perry/Davis-Besse/Beaver Valley, hedging losses, equity issuance, litigation or investigations, sector rotation vs CEG/NRG/TLN) was confirmed or ruled out with dated two-source evidence, and no date-of-high or largest-down-session timeline was established. | low | n/a (no surviving claims) |
+| 6 | VALUATION CROSS-CHECK NOT COMPLETED: no second named-source FY2026/FY2027 EPS consensus was verified to check the stockanalysis.com figures of 8.62 / 10.37, and no EV/EBITDA figures for CEG, NRG or TLN survived. The only valuation-relevant verified datum is the company's own FY2026 Ongoing Adj. EBITDA guidance range of USD 6.8-7.6B (midpoint USD 7,200M), reaffirmed in the Q2 2026 release. | low | n/a (partial; guidance figure is primary) |
+
+**Sources:** https://filecache.investorroom.com/mr5ir_vistracorp_ir/347/Q2_2026_Results_Presentation_vFinal.pdf; https://investor.vistracorp.com/2026-03-17-Vistra-Achieves-Investment-Grade-Credit-Ratings-from-S-P-and-Fitch; https://investor.vistracorp.com/2026-08-07-Vistra-Reports-Second-Quarter-2026-Results; https://investor.vistracorp.com/events-and-presentations; https://investor.vistracorp.com/news; https://www.akerman.com/en/perspectives/ferc-directs-pjm-to-establish-new-rules-and-guidelines-for-co-located-load-and-behind-the-meter-generation.html; https://www.klgates.com/FERC-Orders-PJM-to-Reform-Tariff-for-Co-Located-Generation-and-Load-1-15-2026; https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260109/20260109-item-02---summary-of-december-18-co-located-load-order---presentation.pdf; https://www.prnewswire.com/news-releases/vistra-achieves-investmentgrade-credit-ratings-from-sp-and-fitch-302716271.html; https://www.rtoinsider.com/138538; https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000017/vistra-20260630xearningsre.htm; https://www.sec.gov/Archives/edgar/data/1692819/000119312526073364/d21122dex991.htm
+
+**Open questions (harness):**
+- What caused the ~36% decline from the 217.10 high to the 132.66 low on 2026-05-19, and was it VST-specific or sector-wide? Requires dated price history plus CEG/NRG/TLN drawdowns over the same window and RTO forward-curve data (ERCOT/PJM) for the largest down sessions.
+- What were the size, coupon and stated use of proceeds of the two Sep 10, 2026 senior-notes offerings, and what is pro-forma net debt / Adj. EBITDA after Cogentrix closes (including the ~$1.5B assumed debt and 5M-share issuance)? Have S&P or Fitch commented on the pro-forma profile?
+- What is the 2026-2028 maturity ladder, the FY2026-2027 capex plan, and the funding split for Helix (tranche milestones), Cogentrix and nuclear uprates; and what is the share-count trend and remaining buyback authorization as of Q2 2026?
+- What is a verified second-source FY2026/FY2027 EPS consensus (to check 8.62 / 10.37) and what are current EV/EBITDA multiples for CEG, NRG and TLN; and when will Vistra's IR site post the confirmed Q3 2026 earnings date (aggregators: 2026-11-05)?
+
+### Advisor-measured supplement (Polygon daily bars, 2026-09-24 — NOT harness-verified; price data only, no cause established)
+
+- VST 52-week high 217.10 on **2025-10-16**; low 132.66 on **2026-05-19**; last 138.05. The decline is a stair-step, not a crash: 210 (10/16) -> 163 (12/19) -> 171 (1/13) -> 142 (2/04) -> 177 (2/26) -> 155 (4/10) -> 132.66 low (5/19) -> range 142-157 since June. Largest down sessions: 2026-03-20 -12.8%, 2026-01-07 -8.8%, 2026-08-04 -8.2%, 2025-12-17 -7.8%, 2026-01-16 -7.5%, 2026-02-04 -6.8% — their dated causes remain unestablished.
+- **Peers over the same window (VST-high date to 9/24):** CEG -33.9% (-36.5% from its own 10/15/2025 high), TLN -28.1% (-33.4% from its 10/03/2025 high), NRG -42.3% (-48.4% from its 2/25/2026 high). **The drawdown is sector-wide across AI-power generators, not Vistra-specific** — a measured price fact, not a cause; it rules the idiosyncratic-breakage story down, it does not name the driver.
+- Advisor reading of the risk leg with the supplement: investment-grade balance sheet with USD 6.3B liquidity and 2.4x leverage pre-Cogentrix (pro-forma unknown); the only regulatory item surfaced is not VST-specific and one outlet read it as net-positive; no hedging blow-up, no dilution beyond the 5M Cogentrix shares, no contract cancellation found; the unexplained part is a sector de-rating. For WHEELABILITY (assignment acceptable ~10% lower, ~124): MARGINAL-leaning-PASS on the balance of evidence — the ARM/FTNT shape, where the user carries the open leg as a conviction input. **Gate status: PROVISIONAL — closes only on the user's explicit conviction call on the risk leg**. Not auto-passed.
+- Still owed before any LEAP (not before a shield-end CSP): IR-confirmed Q3 date (aggregators 11/05), pro-forma leverage after Cogentrix and the Sep-10 notes, a second EPS consensus source.

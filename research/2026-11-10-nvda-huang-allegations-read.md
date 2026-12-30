@@ -1,0 +1,29 @@
+# NVDA — the Huang allegations, what the coverage says (read 2026-11-10 ~09:50 PST)
+
+Refresh-by: 2026-11-18 (the morning after the 11/17 after-close print; sooner on any board update, DOJ or Commerce action, or an export-rule announcement)
+Kind: market / issuer-governance news read — five web searches plus one primary fetch (the board statement); search summaries are secondhand; NOT harness-verified. Opposite-direction query run (analysts defending Huang / "overreaction") per the nothing-found rule.
+Decision it serves: a hold-with-reason on NVDA positions whose written price lines have fired; the NVDA tripwire ratification (draft 11/05); the 11/18 re-read.
+
+## Confirmed (primary: NVIDIA board statement, 2026-11-08, fetched)
+- The board opened an independent investigation "after recent reporting that founder and CEO Jensen Huang was the target of a foreign intelligence effort"; a committee of independent directors with outside independent counsel oversees it.
+- "The Board has no reason to believe that either national security or NVIDIA secrets were compromised"; the inquiry will examine all available information. The board states confidence in Huang and his leadership team; no change to his role; no timeline ("further updates as appropriate").
+
+## Reported, not verified (search summaries 11/08–11/10)
+- The allegation: a New York Times report that US agencies found a Chinese businesswoman (Alice Huang, formerly of Singapore-based Megaspeed) smuggled advanced AI chips into China while in a close relationship with Jensen Huang. Huang's memo to staff admitted infidelity and apologised; Nvidia and Huang initially denied the NYT report's substance.
+- Escalation on 11/10 (The Information / Bloomberg via Yahoo, IBTimes, TradingView): at least $7.5B of NVIDIA hardware reportedly shipped to Chinese companies since 2023 through a network linked to Alice Huang; a Commerce chip-smuggling probe of Megaspeed reportedly halted after Nvidia contacted officials, then moved to the DOJ (one outlet notes the report did not establish improper influence); a report that Moonshot AI accessed advanced NVDA chips despite export controls; Nvidia says no evidence of diversion was found. Possible ADDITIONAL US export restrictions on AI chips to China reported as under consideration, no decision.
+- Legal / political: a securities class action filed against Nvidia and Huang (misleading investors); Senator Coons called for a congressional investigation; President Trump said the FBI is looking at the relationship while voicing support for Huang.
+- Stock: −4.3% Monday 11/09, as much as −6% intraday Tuesday 11/10 (Polygon: 11/09 close 178.67 on 3.9x average volume; 11/10 ~167 at 09:20 on 1.7x already).
+- Analyst buzz: succession is the theme (CNBC, Axios: no clear successor; Melius: none named); Redburn: Huang could be forced to step back if the probe finds "something materially more serious" than an undisclosed relationship; Rothschild: resignation not a foregone conclusion; Benzinga: an analyst reads history as "unlikely to exit"; Seaport's Goldberg: do not assume business damage before facts; one outlet quotes "a coin flip" on his keeping the job (unattributed). Opposite query: no one found arguing the selloff is an overreaction in so many words; the defence is "wait for facts", not "nothing here".
+- Earlier Huang-linked litigation on the record is unrelated (the 2018 crypto-revenue class, certified March 2026).
+
+## Reading against the files on record (advisor, hand-reasoned)
+- The drafted tripwires (nvda-tripwires-draft-2026-11-05) carry NO governance clause. Nearest lines: #5 THESIS fires on "a NEW export or regulatory restriction that management quantifies at more than ~8% of revenue" — restrictions are reported as under consideration, nothing enacted, nothing quantified: NOT hit. #3 (customer / buildout) and #1–#2 (numbers): untouched until the 11/17 print. So on the written lines this is not a hit.
+- What would make it thesis-level: (a) the CEO leaving or stepping back (key-person risk, no named successor); (b) a DOJ action or an enacted China export rule that management quantifies; (c) a finding that company secrets or roadmaps were compromised. None has happened. A governance clause (#6: CEO departure / step-back, or a regulatory action naming the company) is proposed for ratification so the 11/18 re-read has something written to read against.
+- The 11/17 call will carry this; the base-rate file (beat-and-fade) was built on prints with no governance overhang — label the sample as not comparable this time.
+
+## Sources
+- https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors (primary, fetched)
+- https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html ; https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html ; https://www.cnbc.com/2026/11/09/jensen-huang-affair-nvidia-succession.html (search summaries)
+- https://www.cbsnews.com/news/nvidia-jensen-huang-investigation-china-intelligence/ ; https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148 ; https://thehill.com/policy/technology/6206971-nvidia-investigates-jensen-huang/ (search summaries)
+- https://finance.yahoo.com/markets/article/nvidia-stock-drops-3-extending-decline-on-report-alleged-chinese-spy-linked-to-nvidia-ceo-aided-75-billion-in-china-chip-shipments-152654028.html ; https://finance.yahoo.com/technology/articles/nvidia-faces-potential-us-chip-113730642.html ; https://www.ibtimes.co.uk/us-suspends-megaspeed-probe-nvidia-china-chip-shipments-1831274 (search summaries)
+- https://www.axios.com/2026/11/09/nvidia-jensen-huang-succession-plan ; https://www.benzinga.com/markets/tech/26/11/63082443/nvidias-jensen-huang-unlikely-to-exit-despite-scandal-analyst-says-history-offers-clues (search summaries)

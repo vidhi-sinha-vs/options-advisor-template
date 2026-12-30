@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# User's real financial data & local artifacts — never commit. Docs promise
+# ALL of store/ stays local (was: only positions/trades globs, leaving e.g.
+# store/scan/ and store/research/ syncable). Already-tracked .gitkeeps are
+# unaffected by this pattern.
+/store/*
+
+# Mid-run deep-research checkpoints — local recovery artifacts, not reports
+/research/.runs/
+
+# User's learned memory — never commit (may contain personal params)
+/memory/*.md
+!/memory/INDEX.md
+# Archive tier (usermemory.archive_fact): old dated analyses moved out of the
+# live index. The pattern above does not reach a subdirectory, so without this
+# line every archived body — and archive/INDEX.md — would be stageable.
+/memory/archive/
+
+# Personal/local Claude Code settings — keep the shared .claude/settings.json,
+# ignore per-machine overrides
+.claude/settings.local.json
+
+# Ephemeral build worktrees (LOOP.md lifecycle) — never staged
+.claude/worktrees/
+
+# Secrets — never commit
+.env
+
+# Eval run output (workspaces are synthetic, but keep results local)
+/evals/results/
