@@ -131,3 +131,8 @@ BXM/BXY/BXMD, S&P DJI, AQR); applying it to single stocks is an evidence-based
 synthesis, not a guarantee. The starter rules reflect one person's choices for
 her own circumstances. Options can lose more than the premium received. You
 make and place every trade yourself.
+
+## Licence
+
+MIT — see [`LICENSE`](LICENSE). The licence covers the code and documents; it is
+not advice and carries no warranty.
